@@ -1,0 +1,6 @@
+[x:250, y:150, align:-2, width:300]
+NPC>Who let you in! Can't you see I'm busy with serious police business here!?
+YOU>Sorry officer. The door to your office was open.
+NPC>>I'm the chief of the MNF Metropolis police department. Civilians are not allowed to burst into my office unannounced like this. If you have anything to report, you can find Officer Watson at the front desk.
+YOU>>Got it, ma’am. Terribly sorry for interrupting you.
+{do end_talk}

@@ -1,0 +1,9 @@
+[x:380, y:130, align:-1, width:250]
+NPC>Howdy-doo!
+YOU>Hey guys! How did you end up in that cell?
+NPC>>Isn't it obvious? Me and the kid are just random victims of false accusations and police brutality.
+YOU>>Sorry to hear that. Both of you look like decent guys to me.
+NPC>>>Would you do me a favor? I've got a pair of paperclips here. Do you know anything about lock picking? I promise you a bonus sex scene with Officer Juggs if you succeed.
+YOU>>>Okay, let me try it.
+{do start_minigame}
+YOU>>>No way. It's too risky.

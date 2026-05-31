@@ -1,0 +1,47 @@
+[x:390, y:135, align:2, width:300]
+NPC>Hello, nice to see you! Welcome to my salon. Would you like a new haircut or a makeup?
+YOU>Yes, haircut please.
+{do function1}
+[x:540, y:150, align:0, width:250]
+NPC>>Awesome! Let's create your new look!
+YOU>>
+[x:390, y:135, align:2, width:300]
+NPC>>>#dynamic_str#
+YOU>>>Okay, I can afford it.
+{do function2}
+NPC>>>>You look amazing! Take care, and come back anytime if you want a change!
+YOU>>>>Thank you, bye.
+YOU>>>No, it's too expensive.
+NPC>>>>That's too bad, but when you can afford it, I hope to see you soon!
+YOU>>>>Good bye.
+YOU>Yeah, a new makeup!
+{do open_makeup_editor}
+[x:540, y:150, align:0, width:250]
+NPC>>Awesome! Let's create your new look!
+YOU>>
+[x:390, y:135, align:2, width:300]
+NPC>>>#dynamic_str#
+YOU>>>Okay, I can afford it.
+{do function2}
+NPC>>>>You look amazing! Take care, and come back anytime if you want a change!
+YOU>>>>Thank you, bye.
+YOU>>>No, it's too expensive.
+NPC>>>>That's too bad, but when you can afford it, I hope to see you soon!
+YOU>>>>Good bye.
+YOU>No thanks.
+NPC>>Well... come back when you need a fresh look. I'm the best at both cutting and coloring.
+YOU>>Ok, I will. Bye!
+{if case1}
+YOU>No, my hair is fine. But let me tell you, you've got a gorgeous ass babe!
+NPC>>Oh, thank you handsome, I'm glad you noticed! I workout a lot to keep it looking great!
+YOU>>Wanna make some extra cash with that ass? If you know what I mean.
+NPC>>>Well...maybe. What kinda money can you offer?
+YOU>>>$100.
+NPC>>>>$100 for my ass!? That's ridiculous! For that kind of money you can find some cheap hooker at Madame Olivia's!
+(faceframe=3)
+YOU>>>$500.
+NPC>>>>Well, okay sweetie, you got yourself a deal...and my ass!
+YOU>>>>Great! Here is your money girl.
+{do function2}
+YOU>>>I don't have any cash mama. But I've got a big thick petnis for you.
+NPC>>>>Not interested!

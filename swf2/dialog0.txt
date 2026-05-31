@@ -1,0 +1,10 @@
+[x:350, y:220, align:0, width:300]
+NPC>My name is Rose.
+YOU>Hey Rose, look what I have here, it's a petnis. Do you like them?
+NPC>>They're kind of cute.
+YOU>>Have you ever had sex with a petnis?
+NPC>>>Hell yeah! Best experience of my life.
+YOU>>>Wanna try it with mine?
+NPC>>>>Sure. Would you let me?
+YOU>>>>Of course, with my pleasure!
+{do function1}

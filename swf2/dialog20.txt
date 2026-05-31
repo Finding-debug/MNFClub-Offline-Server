@@ -1,0 +1,10 @@
+[x:398, y:84, align:-2, width:250]
+NPC>You'd better stay away from this area at night as there is a lot of gang activity lately.
+YOU>Hello, Chief Juggs! Is it a new uniform!?
+NPC>>Yeah... Mayor obliged me to put on this stupid getup. He said the last year was an anal sauce for all of us and we need somehow to cheer up city folks during the holiday season by wearing these costumes.                                                                                     *through teeth* Oh gosh, we're here governed by idiots.
+
+YOU>Officer, tell your breasts to stop staring at my eyes.
+NPC>>Say another word, and you're gonna spend your holidays behind bars.
+
+YOU>>*Fantasize about Officer Juggs*
+{do fantasize}

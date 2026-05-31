@@ -1,0 +1,16 @@
+[x:270, y:164, align:2, width:210]
+NPC>#dynamic_str#
+YOU>No, thank you. I don't have any. Are you a new porter here? I haven't seen you before.
+NPC>>Yeah, I've started here just recently. Unfortunately, this is the only job I was able to get after finishing my pro-wrestling career.
+{if silvia_likes_wrestlers}
+YOU>>What a coincidence! Your sexy receptionist Silvia told me that she is a big time wrestling fan!
+NPC>>>She really told you that?
+YOU>>>Cross my heart! Why don't you try to pick her up?
+NPC>>>>I'm not sure how I could do that.
+{if have_no_flowers}
+YOU>>>>Well, bring her some flowers.
+NPC>>>>>But I don't have any.
+YOU>>>>>Alright, I'll help you with that.
+{if have_flowers}
+YOU>>>>Peace of cake. Go give her these flowers, and try to be nice.
+{do start_sex}

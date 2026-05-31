@@ -1,0 +1,41 @@
+[x:310, y:135, align:2, width:250]
+NPC>Hi cutie! Welcome to the one-and-only, world-famous Mrs. Megamounds Mobile Milk Bar!
+YOU>A Mobile Milk Bar? Never seen that before...
+NPC>>Duh, because I literally just invented it a while ago! Fresh, warm, premium milk cocktails straight from the tap MNF$15! We got strawberry, pistachio, chocolate, and my new holiday special: the Freshly Squeezed Pint! Only MNF$69!
+YOU>>Uh... where do you source the milk from? Some fancy local farm?
+{do squeeze_tits}
+NPC>>>Honey, these double-J money-makers ARE the farm! 100% organic, free-range, grass-fed Megamounds milk, pumped fresh every hour! You can’t get more local than this!
+
+YOU>>>One strawberry, please.
+{do fill_cup1}
+NPC>>>>Bottoms up, handsome! It’s straight-from-the-tit fresh and breastelicious - guaranteed to make you come back for seconds… or thirds!
+YOU>>>>*Take your drink*
+{do take_cup}
+
+YOU>>>One pistachio, please.
+{do fill_cup2}
+NPC>>>>Bottoms up, handsome! It’s straight-from-the-tit fresh and breastelicious - guaranteed to make you come back for seconds… or thirds!
+YOU>>>>*Take your drink*
+{do take_cup}
+
+YOU>>>One chocolate, please.
+{do fill_cup3}
+NPC>>>>Bottoms up, handsome! It’s straight-from-the-tit fresh and breastelicious - guaranteed to make you come back for seconds… or thirds!
+YOU>>>>*Take your drink*
+{do take_cup}
+
+YOU>>>Gimme that Freshly Squeezed Pint, mama!
+{do milk_tits}
+NPC>>>>There ya go, handsome - drink it while it’s hot. Mama’s milk tastes best fresh from the titty.
+YOU>>>>*Take your pint*
+{do take_cup}
+
+{if avatar_is_male}
+YOU>>>I'm lactose intolerant... got anything dairy-free?
+{do pose_reset}
+NPC>>>>Aww poor baby! Good news though, these titties aren’t just a dairy factory; they're also a full-service fun park! For a quick thousand bucks you can titty-fuck'em till you forget your own name. Two grand and I'll climb on top and ride you straight into bankruptcy, handsome! Cash up front, no refunds.
+YOU>>>>*pay MNF$1000* Let me smash those monster knockers!
+{do fuck_tits}
+YOU>>>>*pay MNF$2000* Hop on, you greedy bitch!
+{do fuck_pussy}
+

@@ -1,0 +1,43 @@
+[x:460, y:160, align:2, width:300]
+NPC>Greetings upon you habibi. My name is Abdul. Welcome to Oasis Public Baths!
+{if user_none_premium}
+YOU>Nice to meet you, Abdul. How much is the entrance fee?
+NPC>>Entrance to this facility is free, my friend, but non-premium users must be at least sex level 3 to enter.
+{if sex_level_3_or_over}
+YOU>>Perfect, I'm heading inside.
+{do enter_baths}
+{if sex_level_under_3}
+YOU>>Okay. I'll return when I get to sex level 3.
+{if user_premium}
+YOU>Hello Abdul. May I come in.
+NPC>>Yes, please be our guest!
+YOU>>*enter the baths*
+{do enter_baths}
+
+YOU>Do I have to get naked to come in?
+NPC>>Of course you have to. These are baths, aren't they?
+{if user_none_premium}
+YOU>>How much is the entrance fee?
+NPC>>>Entrance to this facility is free, my friend, but non-premium users must be at least sex level 3 to enter.
+{if sex_level_3_or_over}
+YOU>>>Perfect, I'm heading inside.
+{do enter_baths}
+{if sex_level_under_3}
+YOU>>>Okay, then I'll return when I get to sex level 3.
+{if user_premium}
+YOU>>Okay, may I come in?
+NPC>>>Yes, please be our guest!
+YOU>>>*enter the baths*
+{do enter_baths}
+
+{if need_to_ask_about_fake_gold}
+YOU>Can you sell me a brick of fake gold?
+NPC>>I'm offended! You presume I've spent my hard-earned money on fake jewelry!
+YOU>>Apologies, sir, it was not my intention to--
+NPC>>>I'm just joking! Of course all of this is fake. No one usually knows the difference. I've opened this bath with the profits from my low-cost imitation jewelry business. How much are you willing to pay?
+YOU>>>$MNF 200.
+NPC>>>>Ha! You think I've gotten this far by getting fleeced by my customers? No deal.
+YOU>>>>$MNF 5000.
+NPC>>>>>Now we're talking! A fair price for a top-of-the-line imitation brick! Here you go.
+YOU>>>>>*Buy fake gold brick*
+{do buy_fake_gold_brick}

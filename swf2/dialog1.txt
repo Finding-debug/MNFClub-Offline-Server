@@ -1,0 +1,15 @@
+[x:335, y:160, align:2, width:250]
+NPC>These babies are a GG size. I'm very proud of them!
+{if case1}
+YOU>Oh I would love to have my way with those juggs of yours.
+NPC>>You should obtain at least sex level 2 before you're allowed to fuck my tits.
+YOU>>Okay, I'll return when I get it.
+{if case2}
+YOU>Oh I would love to have my way with those tits of yours.
+NPC>>Well, you can get what you want, but it won't be cheap.
+YOU>>Alrighty, how much do you want?
+NPC>>>$1000 in cash.
+YOU>>>Deal!
+{do function1}
+YOU>>>No... it's way too much.
+NPC>>>>It can't be too much for such spectacular tits as these!

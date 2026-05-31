@@ -1,0 +1,15 @@
+[x:428, y:235, align:0, width:300]
+NPC>Hey! Who are you? You're not allowed to be here!(faceframe=3)
+YOU>#dynamic_str#
+NPC>>My wife and I have lots of work to do down here, so please leave us and be on your way.(faceframe=3)
+{if case1}
+YOU>>Are you guys growing flowers? In the Cave!?
+NPC>>>Yes we are, but these flowers are not "regular flowers". These are called "Moon Flowers" and as you can see they are quite beautiful, but they are also very rare. For they can only be grown in dark caves like this.
+YOU>>>May I buy a bouquet of those?
+NPC>>>>Oh sure! It will be $100.
+YOU>>>>Very good. I'll take some.
+{do function1}
+YOU>>>>Yikes, that's a bit pricey for me.
+NPC>>>>>As I said these flowers are extremely rare. There's no way we can sell them for less!
+{if case2}
+YOU>>Okay, sorry, I'm leaving.

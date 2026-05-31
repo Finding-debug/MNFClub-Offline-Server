@@ -1,0 +1,51 @@
+[x:280, y:215, align:-3, width:350]
+NPC>Hey little human...you sure have guts coming here unaccompanied!
+YOU>I'm sorry to bother you. I heard you provide certain magical services?
+NPC>>Indeed...Ghorza the Stentorian is an expert in potions. What kind of concoction do you seek?
+YOU>>Skin/Eye color transformation.
+{do show_editor}
+[x:153, y:240, align:0, width:250]
+NPC>>>Very well. Choose your new skin or eye colors.
+YOU>>>
+[x:280, y:215, align:-3, width:350]
+NPC>>>>#dynamic_str#
+This potion is going to cost you $2500.
+YOU>>>>Okay.
+{do change_color}
+YOU>>>>Sorry, but that's out of my price range.
+NPC>>>>Come back when you can afford it.
+
+{if allowed_to_buy_futa_potion}
+YOU>>A futa potion, please.
+{do show_futa_potions}
+[x:220, y:240, align:0, width:350]
+NPC>>>Well...the Futa potion is rather tricky. It took me a lot of time to collect all the ingredients to cook it up.                                                                                                    A small dose of this potion will wear off after 24 hours, but a big dose will grant a permanent ability to switch between futa and no-futa versions of yourself!
+
+{if allowed_to_buy_bulk_potion}
+YOU>>A muscle growing potion.
+{do show_bulk_potions}
+[x:220, y:240, align:0, width:350]
+NPC>>>Ahh I see... you interested in Super Bulk Potion! This concoction will pump your muscles and your dong up to extreme levels turning you into a true monster of mass.                                                                                                                               A small dose of this potion will wear off after 24 hours, but a big dose will grant you a permanent ability to get as bulky as a male orc!
+
+{if allowed_to_doubledick_potion}
+YOU>>A double dick potion.
+{do show_doubledick_potions}
+[x:220, y:240, align:0, width:350]
+NPC>>>You have a twisted mind... I love it.          This potion will give its wielder an extra appendage that is incredibly useful for solo double penetration.
+
+{if allowed_to_buy_lactation_potion}
+YOU>>A lactation potion.
+{do show_lactation_potions}
+[x:220, y:240, align:0, width:350]
+NPC>>>Wise choice! This concoction will make your tits produce gallons of milk. Also, it’ll unlock an additional milking sex pose. Horny males thirsty for hot breast juice are gonna be pleased...                                                                                                          Small-dose effect lasts only for 24 hours, but a big dose will grant you lactation power permanently.
+
+{if player_is_male}
+YOU>Wow! You have such magnificent mammories!
+NPC>>I come from a line of orcish warleaders. Our generous curves have been fundamental to our proud identity since my distant ancestor, the famous warchief Griselda the Gifted.
+YOU>>I would pay any price to wedge my cock between those huge titties!
+NPC>>>You must know, MNF Island is a sacred place for our people. If I perform any sexual act here, even with my breasts, I will lose my magical gift of potion making.
+YOU>>>I have an idea. If you're not allowed to give me a titfuck on MNF Island, then maybe you'll be willing to visit my yacht and have some fun there?
+{do check_yacht_item}
+NPC>>>>Great idea, little man! I've never been on a yacht before.
+YOU>>>>*Go to yacht*
+{do go_to_yacht}

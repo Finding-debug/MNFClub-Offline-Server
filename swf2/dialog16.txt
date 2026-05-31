@@ -1,0 +1,27 @@
+[x:300, y:150, align:-2, width:350]
+NPC>Welcome to my BDSM&Fetish shop. What kind of sex toy are you looking for?
+YOU>Do you have any fetish clothing for sale?
+NPC>>We have plenty of those. You may choose any color you like.
+YOU>>Let me see the outfits.
+{do show_clothes}
+{if is_player_female}
+YOU>>Let me see the headwear.
+{do show_headwear}
+{if dont_have_strapon_harness}
+YOU>Do you have any dominant sex toy that could be useful for a group sex?
+{do show_strapon_harness}
+[x:220, y:250, align:-1, width:450]
+NPC>>#dynamic_str#
+YOU>>Great. I take it!
+{do buy_strapon_harness}
+NPC>>>Okay then, let me show the new sex pose you're gonna get.
+YOU>>10k for the strapon!? Who do you think I am, Rockefeller?
+NPC>>>Remember...it's not just a strapon, it unlocks a new awesome sex pose!
+YOU>>>Ah, whatever. Bye!
+{do hide_strapon_harness}
+
+{if have_no_tentacles}
+YOU>I've heard you have this crazy thing called "OctoDildotron".
+{do show_octodildotron}
+[x:220, y:290, align:-1, width:450]
+NPC>>This marvelous SciFi device is able to turn any regular player into a supervillain equipped with 8 huge highly satisfying mechanical dildos! This amazing sex toy comes in bundle with a new sex pose.

@@ -1,0 +1,8 @@
+[x:332, y:123, align:2, width:250]
+NPC>Oh hey there! Look who decided to show up again!
+YOU>Hey Pamela, check out the massive gargoyle monster lurking behind you!
+NPC>>Oh, that old thing? It's just a Halloween decoration the devs threw in.
+YOU>>Seriously? It looks so lifelike. I swear it's eyeing you for a fuck!
+NPC>>>Haha, you're being ridiculous! It's just a harmless statue. Don't let it spook you!
+YOU>>>*Enjoy sex scene*
+{do start_sex}

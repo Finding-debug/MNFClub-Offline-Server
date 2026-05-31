@@ -1,0 +1,14 @@
+[x:415, y:208, align:-2, width:230]
+NPC>Oh, Welcome!
+YOU>Hello Captain! How are things going on here?
+NPC>>Well... We are currently cruising at an altitude of 33,000 feet at an airspeed of 400 miles per hour. The weather looks good and with the tailwind on our side we are expecting to reach our destination ahead of schedule!
+
+{if jet_owner}
+YOU>>Hey, why don't you put it on autopilot for a sec? I would like to meet you with my petnis friend.
+NPC>>>Uhhh... I love to take a good thick cock during a long flight. Close that door and let the fun begin!
+YOU>>>Aye aye, Ma'am!
+{do start_sex}
+
+{if not_jet_owner}
+YOU>>Hey, why don't you put it on autopilot for a sec? I would like to meet you with my petnis friend.
+NPC>>>You know this is a private jet, right? Only a plane owner can expect such a previlage as having sex with a pilot.

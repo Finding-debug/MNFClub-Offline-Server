@@ -1,0 +1,34 @@
+[x:329, y:209, align:1, width:300]
+NPC>Hey, how's it going friend?! Are you looking for something special?
+YOU>What kind of things do you have to offer?
+NPC>>Well, I can get those fast-acting penis growth pills if you're interested.
+{if case1}
+YOU>>Show me those pills. Are they really that effective?
+{do function1}
+[x:399, y:187, align:-2, width:240]
+NPC>>>Yeah, they work just fine. But there's one little problem about these pills...they cause baldness.
+YOU>>>That doesn't matter to me. How much do they cost?
+NPC>>>>Special price just for you. $200.
+YOU>>>>Alright, I'll take it.
+{do function2}
+YOU>>>>$200 is too much, how about $50?
+{do function3}
+[x:329, y:209, align:1, width:300]
+NPC>>>>>How about you shove $50 up your ass! The price is $200, take it or leave it.
+{if case3}
+YOU>>I don't need such pills. Show me what else you've got.
+NPC>>>Unfortunately, I have nothing else to offer for now. Come back later.
+{if case2}
+YOU>>I don't need such pills. Show me what else you've got.
+{do function6}
+[x:399, y:187, align:-2, width:240]
+NPC>>>Are you interested in sex toys? Take a look at this double-ended dildo. It's a bit used but still reliable.
+YOU>>>Okay! How much for this?
+NPC>>>>I think $300 is a fair price.
+YOU>>>>Okay, I'll take it.
+{do function4}
+YOU>>>>$300 for a used dildo!? Are you insane?
+{do function5}
+[x:329, y:209, align:1, width:300]
+NPC>>>>>That's my price, if you don't like it than go elsewhere.
+YOU>Sorry, I don't think I need anything from you. 

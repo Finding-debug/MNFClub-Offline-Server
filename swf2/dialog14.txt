@@ -1,0 +1,12 @@
+[x:370, y:150, align:2, width:300]
+NPC>Hello and welcome to MNF National Bank. How may I help you today?
+YOU>I want to buy some in-game currency.
+{do show_amount_selector}
+YOU>I'd like to make a money transfer to another user.
+{do show_transfer_form}
+YOU>I'd like to inquire about your safety deposit box services.
+NPC>>It would be my pleasure. We have a state-of-the-art vault in the back.
+YOU>>I'd be interested in a tour of the facilities.
+NPC>>>Yes, I'd be happy to accommodate. Please follow me.
+YOU>>>*follow her*
+{do go_to_vault_room}

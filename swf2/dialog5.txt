@@ -1,0 +1,11 @@
+[x:400, y:150, align:-2, width:250]
+NPC>Okay, go ahead.
+YOU>There is a lot of sexy stuff in your museum. I wonder, does it ever make you feel horny?
+NPC>>Not at all, I try to act like a professional at work. But I must admit, one thing that really turns me on is cheesy romantic stuff like flowers and chocolates.
+{if case1}
+YOU>>Thank you Shantel. I'll keep that in mind.
+{if case2}
+YOU>>Then I hope you like the flowers I got for you.                  *GIFT HER FLOWERS*
+NPC>>>Oh, they're beautiful! You're such a sweetheart. I'd love to give you something in return.
+YOU>>>*get your sex present*
+{do function1}

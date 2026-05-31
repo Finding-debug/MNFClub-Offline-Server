@@ -1,0 +1,63 @@
+[x:202, y:151, align:0, width:350]
+NPC>Hi there! How would you like to make a donation to our charity organization, North Pole Salvation?
+YOU>...
+[x:500, y:240, align:2, width:350]
+NPC>>Hand over your money! It's for a good cause.(faceframe=5)
+YOU>>What's the North Pole Salvation charity?
+[x:202, y:151, align:0, width:350]
+NPC>>>I'm glad you asked! We're raising money for hardworking North Pole elves who can't afford breast augmentation for their flat-chested wives.
+YOU>>>...
+[x:500, y:240, align:2, width:350]
+NPC>>>>C'mon, think of my buddies whose wives don't have a big round pair of tits to fuck like Mrs. Claus!(faceframe=5)
+
+YOU>>>>It sounds like a good cause, but unfortunately, I'm flat broke.
+[x:202, y:151, align:0, width:350]
+NPC>>>>>Don't be too hard on yourself, honey. It's the thought that counts.
+
+YOU>>>>*Donate $5*
+{do donate_5_dollars}
+[x:500, y:240, align:2, width:350]
+NPC>>>>>Get out of here, you cheap fuck. Because of Scrooges like you, my friends will be suffering through the holidays without the pillowy warmth of two huge breasts to cheer them up!(faceframe=5)
+YOU>>>>>...
+[x:202, y:151, align:0, width:350]
+NPC>>>>>>Sparky!(faceframe=4)
+YOU>>>>>>...
+NPC>>>>>>>I'm sorry about that, he's under a lot of pressure this time of year. Any donation at all is very much appreciated.
+
+YOU>>>>*Donate $50*
+{do donate_50_dollars}
+[x:202, y:151, align:0, width:350]
+NPC>>>>>Bless you! You deserve a reward for your philanthropy.
+YOU>>>>>...
+{do flash_tits}
+[x:540, y:261, align:0, width:300]
+NPC>>>>>>Holy Christmas! I can't wait to abuse those mammories when our shift is over!(faceframe=7)
+
+{if avatar_is_male}
+YOU>>>>I could donate $500...but I'm not sure it's worth it.
+[x:202, y:151, align:0, width:350]
+NPC>>>>>Goodness! Well, that's the whole point of charity, isn't it? Giving without expecting anything in return?(faceframe=3)
+YOU>>>>>...
+[x:540, y:261, align:0, width:300]
+NPC>>>>>>Mrs. Claus, stop with the holier-than-thou act! Charity is also doing anything it takes to raise money.(faceframe=8)
+YOU>>>>>>...
+NPC>>>>>>>I'll tell you what, if you make this donation, I'll have this stacked bimbo service your candy cane.(faceframe=6)
+YOU>>>>>>>...
+[x:202, y:151, align:0, width:350]
+NPC>>>>>>>>Sparky! That's not in the spirit of Christmas! Having sex with a strang--(faceframe=4)
+YOU>>>>>>>>...
+[x:540, y:261, align:0, width:300]
+NPC>>>>>>>>>Sir, she'll make that $500 donation worth your while. Get to it, Mrs. Milk-Tanks!(faceframe=8)
+YOU>>>>>>>>>...
+[x:202, y:151, align:0, width:350]
+NPC>>>>>>>>>>Oh alright, I'll do it. Follow me, big boy...(faceframe=3)
+YOU>>>>>>>>>>*Pay $500 and fuck Mrs.Claus*
+{do fuck_mrs_claus}
+
+YOU>Wow guys you're legends! I've played a number of MNF games featuring both of you.
+[x:500, y:240, align:2, width:350]
+NPC>>So, You're A Fan?(faceframe=5)
+YOU>>Oh yeah, Sparky! You're one hell of a fucker!
+NPC>>>Let me tell you what if you're willing to donate $100 me and Mrs could take a break and perform a little buttfucking masterclass specially for you.(faceframe=6)
+YOU>>>Sure thing! Take $100! Can't wait to see you plowing that BIG MILFISH ASS!
+{do sparky_buttfucks_mrs_claus}

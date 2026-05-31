@@ -1,0 +1,19 @@
+[x:385, y:120, align:2, width:300]
+NPC>Welcome to Hotel Plaza, how can I help you?
+YOU>Hello, I need a room.
+{do function1}
+YOU>Hey sweetie. May I ask your name?
+NPC>>I'm Silvia.
+{if user_none_premium}
+YOU>>Well Silvia, how about you and I have some wild sex?
+NPC>>>In order to see me doing hardcore stuff, you need to become Premium first.
+YOU>>>*Become Premium User*
+{do become_premium}
+YOU>>>Not interested.
+{if user_premium}
+YOU>>Well Silvia, how about you and I have some wild sex?
+NPC>>>No offense, but you're not my type. At all.
+YOU>>>And just what is your type, if I may ask?
+NPC>>>>I kind of have a crush on professional wrestlers.
+YOU>>>>I'll find you one then!
+{do silvia_likes_wrestlers}

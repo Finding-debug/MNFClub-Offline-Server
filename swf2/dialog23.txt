@@ -1,0 +1,6 @@
+[x:400, y:270, align:-2, width:240]
+NPC>Greetings! How may I help you today?
+YOU>Hello Officer Watson! Mind if you ask you a personal question?
+NPC>>Well...it depends on what kind of question it could be.
+YOU>>Your boss Jasmine Juggs has such an incredible rack. Do you ever have dirty fantasies about her?
+NPC>>>Oh! Boy...well, to be honest...sometimes it can be torture to stay completely professional in the presence of a woman as stunningly voluptuous as Chief Juggs. *sigh* But I try my best to keep my composure at all times.
